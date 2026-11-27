@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27 19:10",
+ "actualizado": "2026-11-27 19:19",
  "sitio": {
   "titulo": "MZA AUTOPARTES CATÁLOGO",
   "whatsapp": "5492615540670",
@@ -34,6 +34,13 @@
    "id": "guardabarros",
    "prefijo": "GB",
    "nombre": "Guardabarros",
+   "singular": "guardabarros",
+   "plural": "guardabarros"
+  },
+  {
+   "id": "guardabarros_indef",
+   "prefijo": "GB",
+   "nombre": "Guardabarros indefinidos",
    "singular": "guardabarros",
    "plural": "guardabarros"
   }
@@ -135,7 +142,7 @@
   },
   {
    "codigo": "GB-100",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero derecho",
    "posicion": "delantero",
    "marca": null,
@@ -169,7 +176,7 @@
   },
   {
    "codigo": "GB-099",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -456,7 +463,7 @@
   },
   {
    "codigo": "GB-090",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -520,7 +527,7 @@
   },
   {
    "codigo": "GB-088",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero izquierdo",
    "posicion": "delantero",
    "marca": null,
@@ -554,7 +561,7 @@
   },
   {
    "codigo": "GB-087",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -680,7 +687,7 @@
   },
   {
    "codigo": "GB-083",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -740,7 +747,7 @@
   },
   {
    "codigo": "GB-081",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -834,7 +841,7 @@
   },
   {
    "codigo": "GB-078",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -954,7 +961,7 @@
   },
   {
    "codigo": "GB-074",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -1284,7 +1291,7 @@
   },
   {
    "codigo": "GB-063",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -1344,7 +1351,7 @@
   },
   {
    "codigo": "GB-061",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -1434,7 +1441,7 @@
   },
   {
    "codigo": "GB-058",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero derecho",
    "posicion": "delantero",
    "marca": null,
@@ -1532,7 +1539,7 @@
   },
   {
    "codigo": "GB-055",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -1991,7 +1998,7 @@
   },
   {
    "codigo": "GB-040",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2051,7 +2058,7 @@
   },
   {
    "codigo": "GB-038",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero izquierdo",
    "posicion": "delantero",
    "marca": null,
@@ -2085,7 +2092,7 @@
   },
   {
    "codigo": "GB-037",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2175,7 +2182,7 @@
   },
   {
    "codigo": "GB-034",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2240,7 +2247,7 @@
   },
   {
    "codigo": "GB-031",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero derecho",
    "posicion": "delantero",
    "marca": null,
@@ -2274,7 +2281,7 @@
   },
   {
    "codigo": "GB-030",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero derecho",
    "posicion": "delantero",
    "marca": null,
@@ -2308,7 +2315,7 @@
   },
   {
    "codigo": "GB-029",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2368,7 +2375,7 @@
   },
   {
    "codigo": "GB-027",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2458,7 +2465,7 @@
   },
   {
    "codigo": "GB-024",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero izquierdo",
    "posicion": "delantero",
    "marca": null,
@@ -2552,7 +2559,7 @@
   },
   {
    "codigo": "GB-021",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2612,7 +2619,7 @@
   },
   {
    "codigo": "GB-019",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2672,7 +2679,7 @@
   },
   {
    "codigo": "GB-017",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero izquierdo",
    "posicion": "delantero",
    "marca": null,
@@ -2740,7 +2747,7 @@
   },
   {
    "codigo": "GB-015",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -2860,7 +2867,7 @@
   },
   {
    "codigo": "GB-011",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero izquierdo",
    "posicion": "delantero",
    "marca": null,
@@ -3025,7 +3032,7 @@
   },
   {
    "codigo": "GB-006",
-   "categoria": "guardabarros",
+   "categoria": "guardabarros_indef",
    "titulo": "Guardabarros delantero",
    "posicion": "delantero",
    "marca": null,
@@ -8972,8 +8979,7 @@
    },
    "fotos": [
     "fotos/OP-590/1.jpg",
-    "fotos/OP-590/2.jpg",
-    "fotos/OP-590/3.jpg"
+    "fotos/OP-590/2.jpg"
    ],
    "alta": "2026-11-19",
    "wa": "Hola, me interesa el producto OP-590 - Óptica delantera derecha Mercedes-Benz Vito 2016. ¿Sigue disponible?",

@@ -123,8 +123,8 @@ def pieza(p):
     if p["categoria"] == "parrilla":
         pos = ""
     lado = ""
-    if p["categoria"] in ("optica", "guardabarros"):  # "Faro trasero izquierdo", "Guardabarros delantero derecho"
-        lado = (p.get(p["categoria"]) or {}).get("lado") or ""
+    if p["categoria"] in ("optica", "guardabarros", "guardabarros_indef"):  # "Faro trasero izquierdo", "Guardabarros delantero derecho"
+        lado = (p.get(datos_cat(p)) or {}).get("lado") or ""
         if cat.get("femenino") and not p.get("pieza"):
             lado = {"izquierdo": "izquierda", "derecho": "derecha"}.get(lado, lado)
     return " ".join(x for x in [nombre, pos, lado] if x)
@@ -142,9 +142,14 @@ def si_no(v, si, no):
     return si if v is True else no if v is False else None
 
 
+def datos_cat(p):
+    """Clave del bloque de datos propios ("guardabarros_indef" usa el mismo bloque que "guardabarros")."""
+    return "guardabarros" if p["categoria"] == "guardabarros_indef" else p["categoria"]
+
+
 def caracteristicas(p):
     """Etiquetas de la ficha y valores para los filtros propios de cada categoría."""
-    c = p.get(p["categoria"]) or {}
+    c = p.get(datos_cat(p)) or {}
     tags, filtros = [], {}
 
     def add(clave, texto, filtro=None):
@@ -188,7 +193,7 @@ def caracteristicas(p):
         if c.get("lente"):
             add("lente", f'Lente {c["lente"]}')
         add("lamparas", si_no(c.get("incluye_lamparas_fichas"), "Incluye lámparas y fichas", "Sin lámparas ni fichas"))
-    elif p["categoria"] == "guardabarros":
+    elif p["categoria"] in ("guardabarros", "guardabarros_indef"):
         lado = {"izquierdo": "Lado izquierdo (conductor)", "derecho": "Lado derecho (acompañante)"}.get(c.get("lado"))
         add("lado", lado, {"izquierdo": "Izquierdo", "derecho": "Derecho"}.get(c.get("lado")))
     elif p["categoria"] == "parrilla":
