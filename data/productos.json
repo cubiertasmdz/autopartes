@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27 19:05",
+ "actualizado": "2026-11-27 19:10",
  "sitio": {
   "titulo": "MZA AUTOPARTES CATÁLOGO",
   "whatsapp": "5492615540670",
@@ -104,6 +104,100 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-102/"
   },
   {
+   "codigo": "GB-101",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero Land Rover",
+   "posicion": "delantero",
+   "marca": "Land Rover",
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo de Land Rover sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-101/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-101 - Guardabarros delantero Land Rover. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-101/"
+  },
+  {
+   "codigo": "GB-100",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero derecho",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
+   "fotos": [
+    "fotos/GB-100/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-100 - Guardabarros delantero derecho. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-100/"
+  },
+  {
+   "codigo": "GB-099",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-099/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-099 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-099/"
+  },
+  {
    "codigo": "GB-098",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Honda Fit",
@@ -132,6 +226,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-098 - Guardabarros delantero Honda Fit. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-098/"
+  },
+  {
+   "codigo": "GB-097",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero Mercedes-Benz",
+   "posicion": "delantero",
+   "marca": "Mercedes-Benz",
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo de Mercedes-Benz sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-097/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-097 - Guardabarros delantero Mercedes-Benz. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-097/"
   },
   {
    "codigo": "GB-096",
@@ -166,7 +290,7 @@
   {
    "codigo": "GB-095",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Honda HR-V",
+   "titulo": "Guardabarros delantero derecho Honda HR-V",
    "posicion": "delantero",
    "marca": "Honda",
    "modelo": "HR-V",
@@ -184,19 +308,23 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-095/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-095 - Guardabarros delantero Honda HR-V. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-095 - Guardabarros delantero derecho Honda HR-V. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-095/"
   },
   {
    "codigo": "GB-094",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Honda CR-V",
+   "titulo": "Guardabarros delantero derecho Honda CR-V",
    "posicion": "delantero",
    "marca": "Honda",
    "modelo": "CR-V",
@@ -214,19 +342,23 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-094/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-094 - Guardabarros delantero Honda CR-V. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-094 - Guardabarros delantero derecho Honda CR-V. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-094/"
   },
   {
    "codigo": "GB-093",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Honda Civic",
+   "titulo": "Guardabarros delantero izquierdo Honda Civic",
    "posicion": "delantero",
    "marca": "Honda",
    "modelo": "Civic",
@@ -244,19 +376,23 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
    "fotos": [
     "fotos/GB-093/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-093 - Guardabarros delantero Honda Civic. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-093 - Guardabarros delantero izquierdo Honda Civic. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-093/"
   },
   {
    "codigo": "GB-092",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Honda Civic",
+   "titulo": "Guardabarros delantero derecho Honda Civic",
    "posicion": "delantero",
    "marca": "Honda",
    "modelo": "Civic",
@@ -274,14 +410,18 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-092/1.jpg",
     "fotos/GB-092/2.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-092 - Guardabarros delantero Honda Civic. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-092 - Guardabarros delantero derecho Honda Civic. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-092/"
   },
   {
@@ -315,9 +455,39 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-091/"
   },
   {
+   "codigo": "GB-090",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-090/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-090 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-090/"
+  },
+  {
    "codigo": "GB-089",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Suzuki Fun",
+   "titulo": "Guardabarros delantero derecho Suzuki Fun",
    "posicion": "delantero",
    "marca": "Suzuki",
    "modelo": "Fun",
@@ -335,14 +505,82 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-089/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-089 - Guardabarros delantero Suzuki Fun. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-089 - Guardabarros delantero derecho Suzuki Fun. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-089/"
+  },
+  {
+   "codigo": "GB-088",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero izquierdo",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-088/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-088 - Guardabarros delantero izquierdo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-088/"
+  },
+  {
+   "codigo": "GB-087",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-087/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-087 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-087/"
   },
   {
    "codigo": "GB-086",
@@ -408,7 +646,7 @@
   {
    "codigo": "GB-084",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Citroën C3",
+   "titulo": "Guardabarros delantero derecho Citroën C3",
    "posicion": "delantero",
    "marca": "Citroën",
    "modelo": "C3",
@@ -426,15 +664,49 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-084/1.jpg",
     "fotos/GB-084/2.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-084 - Guardabarros delantero Citroën C3. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-084 - Guardabarros delantero derecho Citroën C3. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-084/"
+  },
+  {
+   "codigo": "GB-083",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-083/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-083 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-083/"
   },
   {
    "codigo": "GB-082",
@@ -465,6 +737,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-082 - Guardabarros delantero Volkswagen Polo. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-082/"
+  },
+  {
+   "codigo": "GB-081",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-081/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-081 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-081/"
   },
   {
    "codigo": "GB-080",
@@ -499,7 +801,7 @@
   {
    "codigo": "GB-079",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Volkswagen Gol Trend",
+   "titulo": "Guardabarros delantero izquierdo Volkswagen Gol Trend",
    "posicion": "delantero",
    "marca": "Volkswagen",
    "modelo": "Gol Trend",
@@ -517,14 +819,48 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
    "fotos": [
     "fotos/GB-079/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-079 - Guardabarros delantero Volkswagen Gol Trend. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-079 - Guardabarros delantero izquierdo Volkswagen Gol Trend. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-079/"
+  },
+  {
+   "codigo": "GB-078",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-078/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-078 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-078/"
   },
   {
    "codigo": "GB-077",
@@ -615,6 +951,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-075 - Guardabarros delantero Volkswagen Gol Trend. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-075/"
+  },
+  {
+   "codigo": "GB-074",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-074/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-074 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-074/"
   },
   {
    "codigo": "GB-073",
@@ -917,6 +1283,36 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-064/"
   },
   {
+   "codigo": "GB-063",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-063/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-063 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-063/"
+  },
+  {
    "codigo": "GB-062",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Toyota Corolla Cross",
@@ -945,6 +1341,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-062 - Guardabarros delantero Toyota Corolla Cross. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-062/"
+  },
+  {
+   "codigo": "GB-061",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-061/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-061 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-061/"
   },
   {
    "codigo": "GB-060",
@@ -1007,6 +1433,40 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-059/"
   },
   {
+   "codigo": "GB-058",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero derecho",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
+   "fotos": [
+    "fotos/GB-058/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-058 - Guardabarros delantero derecho. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-058/"
+  },
+  {
    "codigo": "GB-057",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Chevrolet Tracker",
@@ -1039,7 +1499,7 @@
   {
    "codigo": "GB-056",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Chevrolet Tracker",
+   "titulo": "Guardabarros delantero izquierdo Chevrolet Tracker",
    "posicion": "delantero",
    "marca": "Chevrolet",
    "modelo": "Tracker",
@@ -1057,19 +1517,53 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
    "fotos": [
     "fotos/GB-056/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-056 - Guardabarros delantero Chevrolet Tracker. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-056 - Guardabarros delantero izquierdo Chevrolet Tracker. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-056/"
+  },
+  {
+   "codigo": "GB-055",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-055/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-055 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-055/"
   },
   {
    "codigo": "GB-054",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Volkswagen up!",
+   "titulo": "Guardabarros delantero derecho Volkswagen up!",
    "posicion": "delantero",
    "marca": "Volkswagen",
    "modelo": "up!",
@@ -1087,13 +1581,17 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-054/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-054 - Guardabarros delantero Volkswagen up!. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-054 - Guardabarros delantero derecho Volkswagen up!. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-054/"
   },
   {
@@ -1430,7 +1928,7 @@
   {
    "codigo": "GB-042",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Volkswagen Gol Power",
+   "titulo": "Guardabarros delantero izquierdo Volkswagen Gol Power",
    "posicion": "delantero",
    "marca": "Volkswagen",
    "modelo": "Gol Power",
@@ -1448,13 +1946,17 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
    "fotos": [
     "fotos/GB-042/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-042 - Guardabarros delantero Volkswagen Gol Power. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-042 - Guardabarros delantero izquierdo Volkswagen Gol Power. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-042/"
   },
   {
@@ -1488,6 +1990,36 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-041/"
   },
   {
+   "codigo": "GB-040",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-040/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-040 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-040/"
+  },
+  {
    "codigo": "GB-039",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Volkswagen Gol Trend",
@@ -1516,6 +2048,100 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-039 - Guardabarros delantero Volkswagen Gol Trend. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-039/"
+  },
+  {
+   "codigo": "GB-038",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero izquierdo",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-038/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-038 - Guardabarros delantero izquierdo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-038/"
+  },
+  {
+   "codigo": "GB-037",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-037/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-037 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-037/"
+  },
+  {
+   "codigo": "GB-036",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero Fiat Adventure",
+   "posicion": "delantero",
+   "marca": "Fiat",
+   "modelo": "Adventure",
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "En el chat figura como Fiat Adventure. Consultanos con tu auto.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-036/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-036 - Guardabarros delantero Fiat Adventure. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-036/"
   },
   {
    "codigo": "GB-035",
@@ -1548,9 +2174,39 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-035/"
   },
   {
+   "codigo": "GB-034",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-034/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-034 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-034/"
+  },
+  {
    "codigo": "GB-033",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Fiat Argo",
+   "titulo": "Guardabarros delantero izquierdo Fiat Argo",
    "posicion": "delantero",
    "marca": "Fiat",
    "modelo": "Argo",
@@ -1568,14 +2224,117 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-033/1.jpg",
+    "fotos/GB-033/2.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-033 - Guardabarros delantero izquierdo Fiat Argo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-033/"
+  },
+  {
+   "codigo": "GB-031",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero derecho",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
+   "fotos": [
+    "fotos/GB-031/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-031 - Guardabarros delantero derecho. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-031/"
+  },
+  {
+   "codigo": "GB-030",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero derecho",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
+   "fotos": [
+    "fotos/GB-030/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-030 - Guardabarros delantero derecho. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-030/"
+  },
+  {
+   "codigo": "GB-029",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
    "caracteristicas": [],
    "filtros": {},
    "fotos": [
-    "fotos/GB-033/1.jpg"
+    "fotos/GB-029/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-033 - Guardabarros delantero Fiat Argo. ¿Sigue disponible?",
-   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-033/"
+   "wa": "Hola, me interesa el producto GB-029 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-029/"
   },
   {
    "codigo": "GB-028",
@@ -1606,6 +2365,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-028 - Guardabarros delantero Fiat Uno Way. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-028/"
+  },
+  {
+   "codigo": "GB-027",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-027/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-027 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-027/"
   },
   {
    "codigo": "GB-026",
@@ -1668,6 +2457,40 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-025/"
   },
   {
+   "codigo": "GB-024",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero izquierdo",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-024/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-024 - Guardabarros delantero izquierdo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-024/"
+  },
+  {
    "codigo": "GB-023",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Chevrolet Celta",
@@ -1728,6 +2551,36 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-022/"
   },
   {
+   "codigo": "GB-021",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-021/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-021 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-021/"
+  },
+  {
    "codigo": "GB-020",
    "categoria": "guardabarros",
    "titulo": "Guardabarros delantero Fiat Palio",
@@ -1756,6 +2609,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-020 - Guardabarros delantero Fiat Palio. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-020/"
+  },
+  {
+   "codigo": "GB-019",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-019/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-019 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-019/"
   },
   {
    "codigo": "GB-018",
@@ -1788,9 +2671,43 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-018/"
   },
   {
+   "codigo": "GB-017",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero izquierdo",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-017/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-017 - Guardabarros delantero izquierdo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-017/"
+  },
+  {
    "codigo": "GB-016",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Fiat Punto",
+   "titulo": "Guardabarros delantero derecho Fiat Punto",
    "posicion": "delantero",
    "marca": "Fiat",
    "modelo": "Punto",
@@ -1808,14 +2725,48 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-016/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-016 - Guardabarros delantero Fiat Punto. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-016 - Guardabarros delantero derecho Fiat Punto. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-016/"
+  },
+  {
+   "codigo": "GB-015",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-015/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-015 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-015/"
   },
   {
    "codigo": "GB-014",
@@ -1908,9 +2859,43 @@
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-012/"
   },
   {
+   "codigo": "GB-011",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero izquierdo",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
+   "fotos": [
+    "fotos/GB-011/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-011 - Guardabarros delantero izquierdo. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-011/"
+  },
+  {
    "codigo": "GB-010",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Toyota Corolla",
+   "titulo": "Guardabarros delantero derecho Toyota Corolla",
    "posicion": "delantero",
    "marca": "Toyota",
    "modelo": "Corolla",
@@ -1928,14 +2913,18 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-010/1.jpg",
     "fotos/GB-010/2.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-010 - Guardabarros delantero Toyota Corolla. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-010 - Guardabarros delantero derecho Toyota Corolla. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-010/"
   },
   {
@@ -1972,7 +2961,7 @@
   {
    "codigo": "GB-008",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Citroën Berlingo",
+   "titulo": "Guardabarros delantero izquierdo Citroën Berlingo",
    "posicion": "delantero",
    "marca": "Citroën",
    "modelo": "Berlingo",
@@ -1990,13 +2979,17 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado izquierdo (conductor)"
+   ],
+   "filtros": {
+    "lado": "Izquierdo"
+   },
    "fotos": [
     "fotos/GB-008/1.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-008 - Guardabarros delantero Citroën Berlingo. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-008 - Guardabarros delantero izquierdo Citroën Berlingo. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-008/"
   },
   {
@@ -2029,6 +3022,36 @@
    "alta": "2026-11-27",
    "wa": "Hola, me interesa el producto GB-007 - Guardabarros delantero Chevrolet Cruze. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-007/"
+  },
+  {
+   "codigo": "GB-006",
+   "categoria": "guardabarros",
+   "titulo": "Guardabarros delantero",
+   "posicion": "delantero",
+   "marca": null,
+   "modelo": null,
+   "version": null,
+   "anio_desde": null,
+   "anio_hasta": null,
+   "anios": "",
+   "compatibles": [],
+   "origen": null,
+   "condicion": "usado",
+   "estado_txt": "Usado",
+   "terminacion": null,
+   "precio": null,
+   "cantidad": 1,
+   "publicacion": "disponible",
+   "oem": null,
+   "observaciones": "Modelo sin identificar. Mandanos una foto o los datos de tu auto y te confirmamos si es compatible.",
+   "caracteristicas": [],
+   "filtros": {},
+   "fotos": [
+    "fotos/GB-006/1.jpg"
+   ],
+   "alta": "2026-11-27",
+   "wa": "Hola, me interesa el producto GB-006 - Guardabarros delantero. ¿Sigue disponible?",
+   "url": "https://cubiertasmdz.github.io/autopartes/p/GB-006/"
   },
   {
    "codigo": "GB-005",
@@ -2095,7 +3118,7 @@
   {
    "codigo": "GB-003",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Toyota Etios",
+   "titulo": "Guardabarros delantero derecho Toyota Etios",
    "posicion": "delantero",
    "marca": "Toyota",
    "modelo": "Etios",
@@ -2113,20 +3136,24 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-003/1.jpg",
     "fotos/GB-003/2.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-003 - Guardabarros delantero Toyota Etios. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-003 - Guardabarros delantero derecho Toyota Etios. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-003/"
   },
   {
    "codigo": "GB-002",
    "categoria": "guardabarros",
-   "titulo": "Guardabarros delantero Toyota Etios",
+   "titulo": "Guardabarros delantero derecho Toyota Etios",
    "posicion": "delantero",
    "marca": "Toyota",
    "modelo": "Etios",
@@ -2144,14 +3171,18 @@
    "publicacion": "disponible",
    "oem": null,
    "observaciones": "",
-   "caracteristicas": [],
-   "filtros": {},
+   "caracteristicas": [
+    "Lado derecho (acompañante)"
+   ],
+   "filtros": {
+    "lado": "Derecho"
+   },
    "fotos": [
     "fotos/GB-002/1.jpg",
     "fotos/GB-002/2.jpg"
    ],
    "alta": "2026-11-27",
-   "wa": "Hola, me interesa el producto GB-002 - Guardabarros delantero Toyota Etios. ¿Sigue disponible?",
+   "wa": "Hola, me interesa el producto GB-002 - Guardabarros delantero derecho Toyota Etios. ¿Sigue disponible?",
    "url": "https://cubiertasmdz.github.io/autopartes/p/GB-002/"
   },
   {
