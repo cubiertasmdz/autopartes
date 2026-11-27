@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Herramienta del catálogo MZA AUTOPARTES (paragolpes, ópticas y parrillas).
+"""Herramienta del catálogo MZA AUTOPARTES (paragolpes, ópticas, parrillas y guardabarros).
 
 Uso:  .venv/bin/python tools/catalogo.py <comando> [opciones]
 
@@ -123,8 +123,8 @@ def pieza(p):
     if p["categoria"] == "parrilla":
         pos = ""
     lado = ""
-    if p["categoria"] == "optica":  # "Faro trasero izquierdo", "Óptica delantera derecha"
-        lado = (p.get("optica") or {}).get("lado") or ""
+    if p["categoria"] in ("optica", "guardabarros"):  # "Faro trasero izquierdo", "Guardabarros delantero derecho"
+        lado = (p.get(p["categoria"]) or {}).get("lado") or ""
         if cat.get("femenino") and not p.get("pieza"):
             lado = {"izquierdo": "izquierda", "derecho": "derecha"}.get(lado, lado)
     return " ".join(x for x in [nombre, pos, lado] if x)
@@ -188,6 +188,9 @@ def caracteristicas(p):
         if c.get("lente"):
             add("lente", f'Lente {c["lente"]}')
         add("lamparas", si_no(c.get("incluye_lamparas_fichas"), "Incluye lámparas y fichas", "Sin lámparas ni fichas"))
+    elif p["categoria"] == "guardabarros":
+        lado = {"izquierdo": "Lado izquierdo (conductor)", "derecho": "Lado derecho (acompañante)"}.get(c.get("lado"))
+        add("lado", lado, {"izquierdo": "Izquierdo", "derecho": "Derecho"}.get(c.get("lado")))
     elif p["categoria"] == "parrilla":
         add("emblema", si_no(c.get("emblema"), "Con emblema", "Sin emblema"))
         add("camara_radar", si_no(c.get("camara_radar"), "Con lugar para cámara/radar", None))

@@ -8,6 +8,7 @@
   "categorias": [
     {"id": "paragolpes", "prefijo": "PG", "nombre": "Paragolpes", "singular": "paragolpes", "plural": "paragolpes"},
     {"id": "optica", "prefijo": "OP", "nombre": "Ópticas", "singular": "óptica", "plural": "ópticas", "femenino": true},
-    {"id": "parrilla", "prefijo": "PR", "nombre": "Parrillas", "singular": "parrilla", "plural": "parrillas", "femenino": true}
+    {"id": "parrilla", "prefijo": "PR", "nombre": "Parrillas", "singular": "parrilla", "plural": "parrillas", "femenino": true},
+    {"id": "guardabarros", "prefijo": "GB", "nombre": "Guardabarros", "singular": "guardabarros", "plural": "guardabarros"}
   ]
 }
