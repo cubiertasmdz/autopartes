@@ -216,7 +216,8 @@ def fotos_de(p):
         return []
     def orden(f):
         return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", f.name)]
-    return [f"fotos/{p['codigo']}/{f.name}" for f in sorted(carpeta.iterdir(), key=orden)
+    # ?v= = fecha de la foto: si se gira o reemplaza, el navegador descarga la nueva
+    return [f"fotos/{p['codigo']}/{f.name}?v={int(f.stat().st_mtime)}" for f in sorted(carpeta.iterdir(), key=orden)
             if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")]
 
 
