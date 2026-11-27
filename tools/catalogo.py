@@ -237,7 +237,8 @@ def publico(p):
         "categoria": p["categoria"],
         "titulo": titulo(p),
         "posicion": p.get("posicion"),
-        "marca": p.get("marca"),
+        # guardabarros sin marca: en el filtro Marca salen como "Indefinidos" (pedido 27/11)
+        "marca": p.get("marca") or ("Indefinidos" if p["categoria"] == "guardabarros" else None),
         "modelo": p.get("modelo"),
         "version": p.get("version"),
         "anio_desde": p.get("anio_desde"),
